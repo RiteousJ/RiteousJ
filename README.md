@@ -21,6 +21,18 @@
 - <b>Python</b>
   - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
 
+- <b>Certifications</b>
+
+  - CompTIA CySA+
+
+  - CompTIA Security+
+ 
+  - CompTIA Project+
+ 
+  - Linux Essentials Certification (LPI)
+ 
+  - ITIL 4 Foundation in IT Service Management
+
 
 <h2> 🤳 Connect with me:</h2>
 
